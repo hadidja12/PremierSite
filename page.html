@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cours DOM</title>
+    <link rel="stylesheet" href="page.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+
+</head>
+
+<body>
+
+    <main>
+        <button class="btn">Alerter</button>
+        <div class="alert-box">
+            <div class="icon">
+                <a class="fas fa-check"></a>
+            </div>
+
+            <div class="texte">
+                <h1>Felicitations</h1>
+                <p>
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                    Modi suscipit enim, cumque ipsum aliquid repudiandae a porro
+                    reprehenderit doloribus unde voluptate et officiis ullam ab quod asperiores molestias, maiores
+                    veniam?
+                </p>
+
+            </div>
+            <button class="fermer">Fermer</button>
+        </div>
+
+    </main>
+    <script>
+        //selection des elements que je vais utiliser
+       const btnouvrir = document.querySelector(".btn");
+        const boite = document.querySelector(".alert-box");
+        const btnfermer = document.querySelector(".fermer");
+
+        // //ajouter la classe sur boite
+         btnouvrir.addEventListener("click", () => {
+             btnouvrir.style.display = "none";
+             
+             boite.classList.add("active");
+            
+        });
+        //pour fermer
+        btnfermer.addEventListener("click", ()=>{
+            boite.classList.remove("active");
+            btnouvrir.style.display = "block";
+
+        });
+
+        
+       
+
+
+
+
+    </script>
+
+</body>
+
+</html>
